@@ -21,38 +21,34 @@ I enjoy working across the full lifecycle: understanding data, developing models
 
 ## 🛠️ Tech Stack
 
-> Brand marks are displayed as standalone icons instead of rectangular badge images.
+<p><sub>Standalone brand icons are used where a reliable SVG is available. Tools without a dependable icon source are shown as text rather than broken images.</sub></p>
 
 **Programming Languages & Databases**
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="44" height="44" alt="Python" title="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="44" height="44" alt="C++" title="C++" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="44" height="44" alt="C" title="C" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="44" height="44" alt="MySQL" title="MySQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="44" height="44" alt="Python" title="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="44" height="44" alt="C++" title="C++" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="44" height="44" alt="C" title="C" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="44" height="44" alt="MySQL" title="MySQL" />
 </p>
 
 **Data Science & Analytics**
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="44" height="44" alt="Pandas" title="Pandas" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="44" height="44" alt="NumPy" title="NumPy" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="44" height="44" alt="Matplotlib" title="Matplotlib" />
-  <img src="https://cdn.simpleicons.org/seaborn/4C72B0" width="44" height="44" alt="Seaborn" title="Seaborn" />
-  <img src="https://cdn.simpleicons.org/powerbi/F2C811" width="44" height="44" alt="Power BI" title="Power BI" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="44" height="44" alt="Pandas" title="Pandas" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="44" height="44" alt="NumPy" title="NumPy" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="44" height="44" alt="Matplotlib" title="Matplotlib" />
+  <strong>Seaborn</strong> · <strong>Power BI</strong>
 </p>
 
 **Machine Learning & Deep Learning**
 
 <p>
   <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" width="44" height="44" alt="Scikit-learn" title="Scikit-learn" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="44" height="44" alt="PyTorch" title="PyTorch" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="44" height="44" alt="TensorFlow" title="TensorFlow" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="44" height="44" alt="OpenCV" title="OpenCV" />
-  <img src="https://cdn.simpleicons.org/xgboost/EC6B23" width="44" height="44" alt="XGBoost" title="XGBoost" />
-  <img src="https://cdn.simpleicons.org/lightgbm/2E8B57" width="44" height="44" alt="LightGBM" title="LightGBM" />
-  <img src="https://cdn.simpleicons.org/optuna/5C4EE5" width="44" height="44" alt="Optuna" title="Optuna" />
-  <img src="https://cdn.simpleicons.org/shap/7A3E9D" width="44" height="44" alt="SHAP" title="SHAP" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="44" height="44" alt="PyTorch" title="PyTorch" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="44" height="44" alt="TensorFlow" title="TensorFlow" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" width="44" height="44" alt="OpenCV" title="OpenCV" />
+  <strong>XGBoost</strong> · <strong>LightGBM</strong> · <strong>Optuna</strong> · <strong>SHAP</strong>
 </p>
 
 **Generative AI, Agentic AI & Backend**
@@ -60,25 +56,24 @@ I enjoy working across the full lifecycle: understanding data, developing models
 <p>
   <img src="https://cdn.simpleicons.org/langchain/1C3C3C" width="44" height="44" alt="LangChain" title="LangChain" />
   <img src="https://cdn.simpleicons.org/langgraph/2563EB" width="44" height="44" alt="LangGraph" title="LangGraph" />
-  <img src="https://cdn.simpleicons.org/faiss/005571" width="44" height="44" alt="FAISS" title="FAISS" />
-  <img src="https://cdn.simpleicons.org/groq/F55036" width="44" height="44" alt="Groq" title="Groq" />
+  <strong>FAISS</strong> · <strong>Groq</strong>
   <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="44" height="44" alt="Hugging Face" title="Hugging Face" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="44" height="44" alt="FastAPI" title="FastAPI" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" width="44" height="44" alt="Flask" title="Flask" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="44" height="44" alt="FastAPI" title="FastAPI" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" width="44" height="44" alt="Flask" title="Flask" />
   <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="44" height="44" alt="Streamlit" title="Streamlit" />
+  <img src="https://cdn.simpleicons.org/n8n/EA4B71" width="44" height="44" alt="n8n" title="n8n" />
 </p>
 
 **Tools & Development**
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="44" height="44" alt="Git" title="Git" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="44" height="44" alt="GitHub" title="GitHub" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="44" height="44" alt="Visual Studio Code" title="Visual Studio Code" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="44" height="44" alt="HTML5" title="HTML5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="44" height="44" alt="CSS3" title="CSS3" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="44" height="44" alt="JavaScript" title="JavaScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="44" height="44" alt="Git" title="Git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="44" height="44" alt="GitHub" title="GitHub" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="44" height="44" alt="Visual Studio Code" title="Visual Studio Code" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="44" height="44" alt="HTML5" title="HTML5" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="44" height="44" alt="CSS3" title="CSS3" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="44" height="44" alt="JavaScript" title="JavaScript" />
 </p>
-
 ---
 
 ## 🚀 All Projects
