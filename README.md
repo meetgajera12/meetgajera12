@@ -21,8 +21,6 @@ I enjoy working across the full lifecycle: understanding data, developing models
 
 ## 🛠️ Tech Stack
 
-<p><sub>Standalone brand icons are used where a reliable SVG is available. Tools without a dependable icon source are shown as text rather than broken images.</sub></p>
-
 **Programming Languages & Databases**
 
 <p>
@@ -38,7 +36,8 @@ I enjoy working across the full lifecycle: understanding data, developing models
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="44" height="44" alt="Pandas" title="Pandas" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="44" height="44" alt="NumPy" title="NumPy" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="44" height="44" alt="Matplotlib" title="Matplotlib" />
-  <strong>Seaborn</strong> · <strong>Power BI</strong>
+  <img src="https://api.iconify.design/logos/seaborn.svg" width="44" height="44" alt="Seaborn" title="Seaborn" />
+  <img src="https://api.iconify.design/logos/power-bi.svg" width="44" height="44" alt="Power BI" title="Power BI" />
 </p>
 
 **Machine Learning & Deep Learning**
@@ -48,7 +47,10 @@ I enjoy working across the full lifecycle: understanding data, developing models
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="44" height="44" alt="PyTorch" title="PyTorch" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="44" height="44" alt="TensorFlow" title="TensorFlow" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" width="44" height="44" alt="OpenCV" title="OpenCV" />
-  <strong>XGBoost</strong> · <strong>LightGBM</strong> · <strong>Optuna</strong> · <strong>SHAP</strong>
+  <img src="https://api.iconify.design/logos/xgboost.svg" width="44" height="44" alt="XGBoost" title="XGBoost" />
+  <img src="https://api.iconify.design/logos/lightgbm.svg" width="44" height="44" alt="LightGBM" title="LightGBM" />
+  <img src="https://cdn.simpleicons.org/optuna/5C4EE5" width="44" height="44" alt="Optuna" title="Optuna" />
+  <img src="https://api.iconify.design/logos/shap.svg" width="44" height="44" alt="SHAP" title="SHAP" />
 </p>
 
 **Generative AI, Agentic AI & Backend**
@@ -56,7 +58,8 @@ I enjoy working across the full lifecycle: understanding data, developing models
 <p>
   <img src="https://cdn.simpleicons.org/langchain/1C3C3C" width="44" height="44" alt="LangChain" title="LangChain" />
   <img src="https://cdn.simpleicons.org/langgraph/2563EB" width="44" height="44" alt="LangGraph" title="LangGraph" />
-  <strong>FAISS</strong> · <strong>Groq</strong>
+  <img src="https://api.iconify.design/logos/faiss.svg" width="44" height="44" alt="FAISS" title="FAISS" />
+  <img src="https://api.iconify.design/logos/groq.svg" width="44" height="44" alt="Groq" title="Groq" />
   <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="44" height="44" alt="Hugging Face" title="Hugging Face" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="44" height="44" alt="FastAPI" title="FastAPI" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" width="44" height="44" alt="Flask" title="Flask" />
