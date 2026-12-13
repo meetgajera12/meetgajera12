@@ -21,49 +21,62 @@ I enjoy working across the full lifecycle: understanding data, developing models
 
 ## 🛠️ Tech Stack
 
+> Brand marks are displayed as standalone icons instead of rectangular badge images.
+
 **Programming Languages & Databases**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,mysql&theme=light" height="44" alt="Python, C++, C and MySQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="44" height="44" alt="Python" title="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="44" height="44" alt="C++" title="C++" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="44" height="44" alt="C" title="C" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="44" height="44" alt="MySQL" title="MySQL" />
 </p>
 
 **Data Science & Analytics**
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="42" alt="Pandas" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="42" alt="NumPy" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="42" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" height="26" alt="Seaborn" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" height="26" alt="Power BI" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="44" height="44" alt="Pandas" title="Pandas" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="44" height="44" alt="NumPy" title="NumPy" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="44" height="44" alt="Matplotlib" title="Matplotlib" />
+  <img src="https://cdn.simpleicons.org/seaborn/4C72B0" width="44" height="44" alt="Seaborn" title="Seaborn" />
+  <img src="https://cdn.simpleicons.org/powerbi/F2C811" width="44" height="44" alt="Power BI" title="Power BI" />
 </p>
 
 **Machine Learning & Deep Learning**
 
 <p>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" height="26" alt="Scikit-learn" />
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=light" height="42" alt="PyTorch, TensorFlow and OpenCV" />
-  <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square" height="26" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/LightGBM-2E8B57?style=flat-square" height="26" alt="LightGBM" />
-  <img src="https://img.shields.io/badge/Optuna-5C4EE5?style=flat-square" height="26" alt="Optuna" />
-  <img src="https://img.shields.io/badge/SHAP-7A3E9D?style=flat-square" height="26" alt="SHAP" />
+  <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" width="44" height="44" alt="Scikit-learn" title="Scikit-learn" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="44" height="44" alt="PyTorch" title="PyTorch" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="44" height="44" alt="TensorFlow" title="TensorFlow" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="44" height="44" alt="OpenCV" title="OpenCV" />
+  <img src="https://cdn.simpleicons.org/xgboost/EC6B23" width="44" height="44" alt="XGBoost" title="XGBoost" />
+  <img src="https://cdn.simpleicons.org/lightgbm/2E8B57" width="44" height="44" alt="LightGBM" title="LightGBM" />
+  <img src="https://cdn.simpleicons.org/optuna/5C4EE5" width="44" height="44" alt="Optuna" title="Optuna" />
+  <img src="https://cdn.simpleicons.org/shap/7A3E9D" width="44" height="44" alt="SHAP" title="SHAP" />
 </p>
 
 **Generative AI, Agentic AI & Backend**
 
 <p>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" height="26" alt="LangChain" />
-  <img src="https://img.shields.io/badge/LangGraph-2563EB?style=flat-square" height="26" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/FAISS-005571?style=flat-square" height="26" alt="FAISS" />
-  <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" height="26" alt="Groq" />
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" height="26" alt="Hugging Face" />
-  <img src="https://skillicons.dev/icons?i=fastapi,flask&theme=light" height="42" alt="FastAPI and Flask" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" height="26" alt="Streamlit" />
+  <img src="https://cdn.simpleicons.org/langchain/1C3C3C" width="44" height="44" alt="LangChain" title="LangChain" />
+  <img src="https://cdn.simpleicons.org/langgraph/2563EB" width="44" height="44" alt="LangGraph" title="LangGraph" />
+  <img src="https://cdn.simpleicons.org/faiss/005571" width="44" height="44" alt="FAISS" title="FAISS" />
+  <img src="https://cdn.simpleicons.org/groq/F55036" width="44" height="44" alt="Groq" title="Groq" />
+  <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="44" height="44" alt="Hugging Face" title="Hugging Face" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="44" height="44" alt="FastAPI" title="FastAPI" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" width="44" height="44" alt="Flask" title="Flask" />
+  <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="44" height="44" alt="Streamlit" title="Streamlit" />
 </p>
 
 **Tools & Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,html,css,js&theme=light" height="44" alt="Git, GitHub, VS Code, HTML, CSS and JavaScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="44" height="44" alt="Git" title="Git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="44" height="44" alt="GitHub" title="GitHub" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="44" height="44" alt="Visual Studio Code" title="Visual Studio Code" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="44" height="44" alt="HTML5" title="HTML5" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="44" height="44" alt="CSS3" title="CSS3" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="44" height="44" alt="JavaScript" title="JavaScript" />
 </p>
 
 ---
